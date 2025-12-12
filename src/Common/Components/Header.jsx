@@ -71,7 +71,7 @@ function Header() {
                             {DropDownStatus &&
                                 <div className='absolute right-0 z-10 mt-2 w-40 origin-top-right rounded-md bg-white shadow-lg'>
                                     <Link to={"/profile"} className='block px-4 py-2 text-sm '>Profile</Link>
-                                    <button onClick={handleLogout} type='button' className='block px-4 py-2 text-sm '>Logout</button>
+                                    <button onClick={handleLogout} type='button' className='block px-4 py-2 text-sm  '>Logout</button>
                                 </div>}
                         </div>}
                 </div>
